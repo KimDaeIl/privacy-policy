@@ -1,0 +1,164 @@
+
+<!--
+  MySherPa 개인정보처리방침 초안 (1.0.0, 2026-11-22 작성)
+  게시: 노션·GitHub Pages 등 누구나 열 수 있는 주소에 올리고, 그 주소를 App Store Connect "개인정보처리방침 URL"에 넣는다
+  ⚠️ 게시 전 대표 확인: [시행일] · [문의 이메일] · [개인정보 보호책임자 이름] 채우기, Firebase 콘솔의 Analytics 데이터 보관 기간(2개월/14개월) 확인
+  근거: 앱 코드(분석 이벤트 4종, 광고 추적 권한 요청 없음, 서버 없음), docs/release/app-store-1.0.0.md §5 개인정보 라벨
+  아래 한국어 본문과 영어 본문을 같은 페이지에 함께 게시한다
+-->
+
+# MySherPa 개인정보처리방침
+
+시행일: [2026년 11월 22일]
+
+MySherPa(이하 "앱")는 여행 일정, 장소, 사진, PDF, 메모 같은 여행 정보를 **사용자의 iPhone 안에만** 저장하는 여행 플래너예요. 회원가입이나 로그인이 없고, 개발자가 운영하는 서버도 없어요. 이 방침은 앱을 쓰는 동안 어떤 정보가 어디에서 처리되는지 알려 드려요.
+
+## 1. 기기 안에만 저장하는 정보
+
+여행 이름·기간, 장소(이름·주소·좌표), 태그, 메모, 사용자가 고른 사진과 PDF는 모두 기기 안의 앱 저장 공간에만 저장돼요. 개발자는 이 정보를 받거나 볼 수 없어요.
+
+- **사진:** 사진 보관함은 사용자가 사진을 고를 때만 접근하고, 고른 사진은 앱 저장 공간에 복사돼요.
+- **PDF:** 파일 앱에서 사용자가 고른 PDF만 앱 저장 공간에 복사해요.
+- **위치:** 앱은 기기의 위치 정보(GPS)를 요청하지도, 수집하지도 않아요. 장소의 좌표는 사용자가 검색하거나 지도에서 고른 곳의 좌표예요.
+- **삭제:** 앱에서 여행·장소·자료를 지우면 해당 정보와 파일이 기기에서 삭제돼요. 앱을 삭제하면 모든 정보가 함께 지워져요. iCloud 같은 외부 백업이나 동기화는 하지 않아요. 다만 iPhone 자체 백업에는 다른 앱처럼 앱 데이터가 포함될 수 있어요.
+
+## 2. 앱 기능을 위해 외부로 보내는 정보
+
+아래 기능을 쓸 때는 기기가 해당 서비스와 직접 통신해요. 개발자는 이 통신 내용을 받지 않아요.
+
+| 기능 | 서비스 | 보내는 정보 |
+|------|--------|-------------|
+| 장소 검색 | Apple 지도(MapKit) | 입력한 검색어, 검색 범위 |
+| 지도 화면 | Google 지도 SDK | 지도 타일 요청(보고 있는 지역), IP 주소 등 기기 정보 |
+| 길 안내 | Apple 지도·Google 지도 앱 | 사용자가 길 안내를 누른 장소의 좌표 |
+
+각 서비스의 처리는 해당 회사의 개인정보처리방침을 따라요. ([Apple](https://www.apple.com/legal/privacy/) · [Google](https://policies.google.com/privacy))
+
+## 3. 자동으로 수집되는 정보 (분석·오류·광고)
+
+앱 개선과 무료 제공(광고)을 위해 Google의 도구를 써요. 여행 이름, 장소, 메모, 사진, PDF의 **내용은 보내지 않아요.**
+
+| 목적 | 도구 | 수집 항목 |
+|------|------|-----------|
+| 이용 통계 | Firebase Analytics | 앱 사용 이벤트 4가지(여행 만들기, 장소 추가, 방문 체크, 자료 추가 — 자료는 종류만), 앱 설치 단위로 앱이 만든 임의 ID, 기기 종류, OS 버전, 국가·언어 등 기기 정보, 앱 사용 시간 |
+| 오류 분석 | Firebase Crashlytics | 앱이 비정상 종료될 때의 오류 기록, 기기 종류, OS 버전 |
+| 광고 | Google AdMob (홈 화면 하단 배너) | 광고 표시·클릭 기록, 기기 정보, IP 주소로 추정한 대략적 위치 |
+
+- **광고 추적을 하지 않아요.** 앱은 "앱 추적 투명성(ATT)" 권한을 요청하지 않아서, 광고 식별자(IDFA)를 쓰지 않아요. 다른 회사의 앱·웹사이트 정보와 연결해 사용자를 추적하는 데 쓰지 않아요.
+- 이 정보로 개발자가 사용자 개인을 알아볼 수는 없어요.
+
+## 4. 보유 기간과 파기
+
+- **기기 안의 정보:** 사용자가 지우거나 앱을 삭제할 때까지 보관해요.
+- **Firebase Analytics:** Firebase 설정에 따른 기간 동안 보관한 뒤 자동으로 삭제돼요. 14개월
+- **Firebase Crashlytics:** 오류 기록은 90일 동안 보관한 뒤 자동으로 삭제돼요.
+- **AdMob:** Google의 정책에 따라 보관돼요.
+
+## 5. 제3자 제공과 처리 위탁, 국외 이전
+
+개발자는 개인정보를 판매하거나 제3자에게 제공하지 않아요. 3장의 분석·오류·광고 기능은 아래 회사가 처리하고, 정보는 해외(미국 등)의 서버에 저장될 수 있어요.
+
+| 받는 자 | 이전 국가 | 항목 | 목적 | 보유 기간 |
+|---------|-----------|------|------|-----------|
+| Google LLC (Firebase, AdMob) | 미국 등 Google 데이터센터 소재국 | 3장의 수집 항목 | 이용 통계, 오류 분석, 광고 표시 | 4장과 같음 |
+
+정보는 앱을 쓰는 동안 인터넷을 통해 수시로 전송돼요. 이전을 원하지 않으시면 앱 사용을 중단하고 앱을 삭제해 주세요. 이미 전송된 분석 정보의 삭제가 필요하면 아래 문의처로 연락해 주세요.
+
+## 6. 이용자의 권리
+
+언제든 앱 안에서 정보를 확인·수정·삭제할 수 있어요. 앱을 삭제하면 기기 안의 모든 정보가 지워져요. 3장에서 수집한 정보에 대해 열람·삭제·처리 정지를 원하시면 아래 문의처로 연락해 주세요. 지체 없이 처리해 드릴게요.
+
+## 7. 아동의 개인정보
+
+앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알고서 수집하지 않아요.
+
+## 8. 안전성 확보 조치
+
+여행 정보는 iOS가 앱마다 분리해 보호하는 저장 공간에 저장돼요. 외부 서비스와의 통신은 암호화(HTTPS)로 이루어져요.
+
+## 9. 개인정보 보호책임자와 문의
+
+- 개인정보 보호책임자: kimveloper
+- 이메일: kim.veloper@gmail.com
+
+개인정보 침해 신고·상담은 아래 기관에도 할 수 있어요.
+- 개인정보침해신고센터: privacy.kisa.or.kr / 국번 없이 118
+- 개인정보분쟁조정위원회: www.kopico.go.kr / 1833-6972
+
+## 10. 방침의 변경
+
+이 방침이 바뀌면 이 페이지에 바뀐 내용과 시행일을 알려 드려요.
+
+---
+
+# MySherPa Privacy Policy
+
+Effective date: [Month DD, 2026]
+
+MySherPa ("the app") is a trip planner that stores your trip information — plans, places, photos, PDFs and notes — **only on your iPhone**. There is no sign-up or sign-in, and the developer runs no server.
+
+## 1. Information stored only on your device
+
+Trip names and dates, places (name, address, coordinates), tags, notes, and the photos and PDFs you choose are stored only in the app's storage on your device. The developer never receives or sees them.
+
+- **Photos:** The app accesses your photo library only when you pick photos. The photos you pick are copied into the app's storage.
+- **PDFs:** Only the PDFs you pick in the Files app are copied into the app's storage.
+- **Location:** The app does not request or collect your device's location (GPS). Place coordinates come from places you search for or pick on the map.
+- **Deletion:** Deleting a trip, place or document removes it from your device, and deleting the app removes everything. The app does not sync or back up to iCloud or any other service. Like any app, its data may be included in your iPhone's own backups.
+
+## 2. Information sent to provide features
+
+When you use these features, your device talks directly to the service. The developer does not receive this data.
+
+| Feature | Service | Data sent |
+|---------|---------|-----------|
+| Place search | Apple Maps (MapKit) | Your search text and the search area |
+| Map | Google Maps SDK | Map tile requests (the area you view), device information such as IP address |
+| Directions | Apple Maps / Google Maps app | Coordinates of the place you ask directions to |
+
+These services follow their own privacy policies ([Apple](https://www.apple.com/legal/privacy/) · [Google](https://policies.google.com/privacy)).
+
+## 3. Information collected automatically (analytics, crashes, ads)
+
+We use Google tools to improve the app and keep it free with ads. **The content** of your trips, places, notes, photos and PDFs is never sent.
+
+| Purpose | Tool | Data collected |
+|---------|------|----------------|
+| Usage analytics | Firebase Analytics | 4 usage events (trip created, place added, visit checked, document added — type only), a random ID created by the app per install, device model, OS version, country/language and other device info, app usage time |
+| Crash reporting | Firebase Crashlytics | Crash logs, device model, OS version |
+| Advertising | Google AdMob (banner at the bottom of Home) | Ad impressions and clicks, device information, approximate location derived from IP address |
+
+- **No tracking.** The app does not ask for App Tracking Transparency permission, so it does not use the advertising identifier (IDFA). Your data is not linked with other companies' apps or websites to track you.
+- The developer cannot identify you personally from this data.
+
+## 4. Retention and deletion
+
+- **On-device data:** kept until you delete it or the app.
+- **Firebase Analytics:** deleted automatically after the retention period set in Firebase. 14 months
+- **Firebase Crashlytics:** crash logs are deleted automatically after 90 days.
+- **AdMob:** retained under Google's policies.
+
+## 5. Sharing and international transfers
+
+The developer does not sell or share your personal information. The analytics, crash and ad features in section 3 are processed by Google LLC, and the data may be stored on servers outside your country, including in the United States, for the purposes and periods described above.
+
+## 6. Your rights
+
+You can view, edit or delete your information in the app at any time, and deleting the app removes all on-device data. To access, delete or stop processing of the data in section 3, contact us below.
+
+## 7. Children
+
+The app is not directed to children under 14 and does not knowingly collect their personal information.
+
+## 8. Security
+
+Trip data is stored in the app's sandboxed storage protected by iOS. Communication with outside services is encrypted (HTTPS).
+
+## 9. Contact
+
+- Privacy officer: KimVeloper
+- Email: kim.veloper@gmailcom
+
+## 10. Changes
+
+If this policy changes, we will post the updated policy and its effective date on this page.
