@@ -1,15 +1,11 @@
-
-<!--
-  MySherPa 개인정보처리방침 초안 (1.0.0, 2026-11-22 작성)
-  게시: 노션·GitHub Pages 등 누구나 열 수 있는 주소에 올리고, 그 주소를 App Store Connect "개인정보처리방침 URL"에 넣는다
-  ⚠️ 게시 전 대표 확인: [시행일] · [문의 이메일] · [개인정보 보호책임자 이름] 채우기, Firebase 콘솔의 Analytics 데이터 보관 기간(2개월/14개월) 확인
-  근거: 앱 코드(분석 이벤트 4종, 광고 추적 권한 요청 없음, 서버 없음), docs/release/app-store-1.0.0.md §5 개인정보 라벨
-  아래 한국어 본문과 영어 본문을 같은 페이지에 함께 게시한다
--->
+---
+layout: default
+title: MySherPa - 개인정보처리방침 / Privacy Policy
+---
 
 # MySherPa 개인정보처리방침
 
-시행일: [2026년 11월 22일]
+시행일: 2026년 11월 22일
 
 MySherPa(이하 "앱")는 여행 일정, 장소, 사진, PDF, 메모 같은 여행 정보를 **사용자의 iPhone 안에만** 저장하는 여행 플래너예요. 회원가입이나 로그인이 없고, 개발자가 운영하는 서버도 없어요. 이 방침은 앱을 쓰는 동안 어떤 정보가 어디에서 처리되는지 알려 드려요.
 
@@ -50,7 +46,7 @@ MySherPa(이하 "앱")는 여행 일정, 장소, 사진, PDF, 메모 같은 여�
 ## 4. 보유 기간과 파기
 
 - **기기 안의 정보:** 사용자가 지우거나 앱을 삭제할 때까지 보관해요.
-- **Firebase Analytics:** Firebase 설정에 따른 기간 동안 보관한 뒤 자동으로 삭제돼요. 14개월
+- **Firebase Analytics:** 14개월 동안 보관한 뒤 자동으로 삭제돼요.
 - **Firebase Crashlytics:** 오류 기록은 90일 동안 보관한 뒤 자동으로 삭제돼요.
 - **AdMob:** Google의 정책에 따라 보관돼요.
 
@@ -93,7 +89,7 @@ MySherPa(이하 "앱")는 여행 일정, 장소, 사진, PDF, 메모 같은 여�
 
 # MySherPa Privacy Policy
 
-Effective date: [Month DD, 2026]
+Effective date: November 22, 2026
 
 MySherPa ("the app") is a trip planner that stores your trip information — plans, places, photos, PDFs and notes — **only on your iPhone**. There is no sign-up or sign-in, and the developer runs no server.
 
@@ -134,7 +130,7 @@ We use Google tools to improve the app and keep it free with ads. **The content*
 ## 4. Retention and deletion
 
 - **On-device data:** kept until you delete it or the app.
-- **Firebase Analytics:** deleted automatically after the retention period set in Firebase. 14 months
+- **Firebase Analytics:** deleted automatically after 14 months.
 - **Firebase Crashlytics:** crash logs are deleted automatically after 90 days.
 - **AdMob:** retained under Google's policies.
 
@@ -156,8 +152,8 @@ Trip data is stored in the app's sandboxed storage protected by iOS. Communicati
 
 ## 9. Contact
 
-- Privacy officer: KimVeloper
-- Email: kim.veloper@gmailcom
+- Privacy officer: kimveloper
+- Email: kim.veloper@gmail.com
 
 ## 10. Changes
 
