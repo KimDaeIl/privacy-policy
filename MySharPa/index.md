@@ -5,7 +5,7 @@ title: MySherPa - 개인정보처리방침 / Privacy Policy
 
 # MySherPa 개인정보처리방침
 
-시행일: 2026년 11월 22일
+시행일: 2026년 11월 24일
 
 MySherPa(이하 "앱")는 여행 일정, 장소, 사진, PDF, 메모 같은 여행 정보를 **사용자의 iPhone 안에만** 저장하는 여행 플래너예요. 회원가입이나 로그인이 없고, 개발자가 운영하는 서버도 없어요. 이 방침은 앱을 쓰는 동안 어떤 정보가 어디에서 처리되는지 알려 드려요.
 
@@ -27,6 +27,8 @@ MySherPa(이하 "앱")는 여행 일정, 장소, 사진, PDF, 메모 같은 여�
 | 장소 검색 | Apple 지도(MapKit) | 입력한 검색어, 검색 범위 |
 | 지도 화면 | Google 지도 SDK | 지도 타일 요청(보고 있는 지역), IP 주소 등 기기 정보 |
 | 길 안내 | Apple 지도·Google 지도 앱 | 사용자가 길 안내를 누른 장소의 좌표 |
+| Google 목록 가져오기 (링크) | Google 지도 | 붙여 넣은 공유 목록의 ID, 앱 언어 |
+| Google 목록 가져오기 (CSV 파일) | Apple 지도(MapKit) | 파일 속 장소 이름, 입력한 도시 이름 (위치 찾기용). 파일 자체는 보내지 않아요 |
 
 각 서비스의 처리는 해당 회사의 개인정보처리방침을 따라요. ([Apple](https://www.apple.com/legal/privacy/) · [Google](https://policies.google.com/privacy))
 
@@ -89,7 +91,7 @@ MySherPa(이하 "앱")는 여행 일정, 장소, 사진, PDF, 메모 같은 여�
 
 # MySherPa Privacy Policy
 
-Effective date: November 22, 2026
+Effective date: November 24, 2026
 
 MySherPa ("the app") is a trip planner that stores your trip information — plans, places, photos, PDFs and notes — **only on your iPhone**. There is no sign-up or sign-in, and the developer runs no server.
 
@@ -111,6 +113,8 @@ When you use these features, your device talks directly to the service. The deve
 | Place search | Apple Maps (MapKit) | Your search text and the search area |
 | Map | Google Maps SDK | Map tile requests (the area you view), device information such as IP address |
 | Directions | Apple Maps / Google Maps app | Coordinates of the place you ask directions to |
+| Import Google Maps list (link) | Google Maps | The ID of the shared list you paste, app language |
+| Import Google Maps list (CSV file) | Apple Maps (MapKit) | Place names in the file and the city you enter (to find locations). The file itself is not sent |
 
 These services follow their own privacy policies ([Apple](https://www.apple.com/legal/privacy/) · [Google](https://policies.google.com/privacy)).
 
