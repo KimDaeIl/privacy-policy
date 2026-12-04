@@ -42,7 +42,7 @@ MySherPa(이하 "앱")는 여행 일정, 장소, 사진, PDF, 메모 같은 여�
 |------|------|-----------|
 | 이용 통계 | Firebase Analytics | 앱 사용 이벤트 4가지(여행 만들기, 장소 추가, 방문 체크, 자료 추가 — 자료는 종류만), 앱 설치 단위로 앱이 만든 임의 ID, 기기 종류, OS 버전, 국가·언어 등 기기 정보, 앱 사용 시간 |
 | 오류 분석 | Firebase Crashlytics | 앱이 비정상 종료될 때의 오류 기록, 기기 종류, OS 버전 |
-| 광고 | Google AdMob (홈 화면 하단 배너) | 광고 표시·클릭 기록, 기기 정보, IP 주소로 추정한 대략적 위치 |
+| 광고 | Google AdMob (홈 화면 하단·일정 목록 맨 끝 배너) | 광고 표시·클릭 기록, 기기 정보, IP 주소로 추정한 대략적 위치 |
 
 - **광고 추적을 하지 않아요.** 앱은 "앱 추적 투명성(ATT)" 권한을 요청하지 않아서, 광고 식별자(IDFA)를 쓰지 않아요. 다른 회사의 앱·웹사이트 정보와 연결해 사용자를 추적하는 데 쓰지 않아요.
 - 이 정보로 개발자가 사용자 개인을 알아볼 수는 없어요.
@@ -130,7 +130,7 @@ We use Google tools to improve the app and keep it free with ads. **The content*
 |---------|------|----------------|
 | Usage analytics | Firebase Analytics | 4 usage events (trip created, place added, visit checked, document added — type only), a random ID created by the app per install, device model, OS version, country/language and other device info, app usage time |
 | Crash reporting | Firebase Crashlytics | Crash logs, device model, OS version |
-| Advertising | Google AdMob (banner at the bottom of Home) | Ad impressions and clicks, device information, approximate location derived from IP address |
+| Advertising | Google AdMob (banners at the bottom of Home and at the end of the schedule list) | Ad impressions and clicks, device information, approximate location derived from IP address |
 
 - **No tracking.** The app does not ask for App Tracking Transparency permission, so it does not use the advertising identifier (IDFA). Your data is not linked with other companies' apps or websites to track you.
 - The developer cannot identify you personally from this data.
