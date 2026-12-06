@@ -5,7 +5,7 @@ title: MySherPa - 개인정보처리방침 / Privacy Policy
 
 # MySherPa 개인정보처리방침
 
-시행일: 2026년 12월 4일
+시행일: 2026년 12월 6일
 
 MySherPa(이하 "앱")는 여행 일정, 장소, 사진, PDF, 메모 같은 여행 정보를 **사용자의 iPhone 안에만** 저장하는 여행 플래너예요. 회원가입이나 로그인이 없고, 개발자가 운영하는 서버도 없어요. 이 방침은 앱을 쓰는 동안 어떤 정보가 어디에서 처리되는지 알려 드려요.
 
@@ -53,6 +53,7 @@ MySherPa(이하 "앱")는 여행 일정, 장소, 사진, PDF, 메모 같은 여�
 - **Firebase Analytics:** 14개월 동안 보관한 뒤 자동으로 삭제돼요.
 - **Firebase Crashlytics:** 오류 기록은 90일 동안 보관한 뒤 자동으로 삭제돼요.
 - **AdMob:** Google의 정책에 따라 보관돼요.
+- **문의 메일:** 답변을 마친 날부터 1년 동안 보관한 뒤 지워요.
 
 ## 5. 제3자 제공과 처리 위탁, 국외 이전
 
@@ -81,6 +82,8 @@ MySherPa(이하 "앱")는 여행 일정, 장소, 사진, PDF, 메모 같은 여�
 - 개인정보 보호책임자: kimveloper
 - 이메일: kim.veloper@gmail.com
 
+앱의 홈 ••• → **문의하기**를 누르면 기기의 메일 앱이 열려요. 보내 주신 메일의 주소와 내용, 본문 아래에 미리 넣어 두는 앱 버전·iOS 버전·기기 모델(보내기 전에 지울 수 있어요)은 답변에만 쓰고, 4장의 기간이 지나면 지워요.
+
 개인정보 침해 신고·상담은 아래 기관에도 할 수 있어요.
 - 개인정보침해신고센터: privacy.kisa.or.kr / 국번 없이 118
 - 개인정보분쟁조정위원회: www.kopico.go.kr / 1833-6972
@@ -93,7 +96,7 @@ MySherPa(이하 "앱")는 여행 일정, 장소, 사진, PDF, 메모 같은 여�
 
 # MySherPa Privacy Policy
 
-Effective date: December 4, 2026
+Effective date: December 6, 2026
 
 MySherPa ("the app") is a trip planner that stores your trip information — plans, places, photos, PDFs and notes — **only on your iPhone**. There is no sign-up or sign-in, and the developer runs no server.
 
@@ -141,6 +144,7 @@ We use Google tools to improve the app and keep it free with ads. **The content*
 - **Firebase Analytics:** deleted automatically after 14 months.
 - **Firebase Crashlytics:** crash logs are deleted automatically after 90 days.
 - **AdMob:** retained under Google's policies.
+- **Support emails:** kept for 1 year after we finish replying, then deleted.
 
 ## 5. Sharing and international transfers
 
@@ -162,6 +166,8 @@ Trip data is stored in the app's sandboxed storage protected by iOS. Communicati
 
 - Privacy officer: kimveloper
 - Email: kim.veloper@gmail.com
+
+Tapping **Contact Us** in the Home ••• menu opens your Mail app. We use your email address, your message, and the app version, iOS version and device model filled in below the message (you can delete them before sending) only to reply, and delete them after the period in section 4.
 
 ## 10. Changes
 
