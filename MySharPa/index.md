@@ -5,7 +5,7 @@ title: MySherPa - 개인정보처리방침 / Privacy Policy
 
 # MySherPa 개인정보처리방침
 
-시행일: 2026년 12월 8일
+시행일: 2026년 12월 12일
 
 MySherPa(이하 "앱")는 여행 일정, 장소, 사진, PDF, 메모 같은 여행 정보를 **사용자의 iPhone·Android 휴대폰 안에만** 저장하는 여행 플래너예요. iOS 앱과 Android 앱에 같은 방침을 적용하고, 다른 부분은 따로 적었어요. 회원가입이나 로그인이 없고, 개발자가 운영하는 서버도 없어요. 이 방침은 앱을 쓰는 동안 어떤 정보가 어디에서 처리되는지 알려 드려요.
 
@@ -18,8 +18,8 @@ MySherPa(이하 "앱")는 여행 일정, 장소, 사진, PDF, 메모 같은 여�
 - **위치:** 앱은 기기의 위치 정보(GPS)를 요청하지도, 수집하지도 않아요. 장소의 좌표는 사용자가 검색하거나 지도에서 고른 곳의 좌표예요.
 - **삭제:** 앱에서 여행·장소·자료를 지우면 해당 정보와 파일이 기기에서 삭제돼요. 앱을 삭제하면 모든 정보가 함께 지워져요. iCloud 같은 외부 백업이나 동기화는 하지 않아요. 다만 iPhone 자체 백업에는 다른 앱처럼 앱 데이터가 포함될 수 있어요. Android 앱은 Google 백업·기기 이전에 앱 데이터를 포함하지 않아요.
 - **여행자 정보(여권·주소·연락처):** 여행자 정보는 이 iPhone 키체인에만 암호화되어 저장되고, iPhone 백업·iCloud에 포함되지 않으며, 개발자에게 전송되지 않아요. 열 때마다 Face ID(또는 Touch ID·기기 암호)로 본인 확인을 해요. 주민등록번호는 받지 않아요. 지우는 방법: 여행자 정보 화면의 [모두 지우기], iPhone 기기 암호 끄기. 앱을 삭제한 뒤 다시 설치하면 남은 정보를 처음 실행할 때 지워요.
-  - **Android:** 여행자 정보는 Android 앱의 다음 업데이트에서 제공해요. 그때 저장·삭제 방법을 이 방침에 함께 알려 드려요.
-- **카메라(iOS 앱, Android는 여행자 정보와 함께 다음 업데이트):** 여권 아래 두 줄을 읽어 여행자 정보를 채울 때만 카메라를 써요. 읽기는 기기 안에서 하고, 카메라 화면과 여권 사진은 저장하지 않아요. [사진에서 읽기]로 고른 사진도 읽은 뒤 저장하지 않아요.
+  - **Android:** 여행자 정보는 이 휴대폰의 Android Keystore 키로 암호화되어 앱 안에만 저장되고, 백업에 포함되지 않으며, 개발자에게 전송되지 않아요. 열 때마다 지문 등 보안 등급이 높은 생체 인증 또는 화면 잠금(PIN·패턴·비밀번호)으로 본인 확인을 해요. 여행자 정보 화면은 최근 앱 미리보기·스크린샷·화면 녹화에 내용이 찍히지 않아요. 지우는 방법: [모두 지우기], 화면 잠금 끄기, 앱 삭제(앱을 지우면 바로 함께 지워져요).
+- **카메라:** 여권 아래 두 줄을 읽어 여행자 정보를 채울 때만 카메라를 써요. 읽기는 기기 안에서 하고, 카메라 화면과 여권 사진은 저장하지 않아요. [사진에서 읽기]로 고른 사진도 읽은 뒤 저장하지 않아요.
 
 ## 2. 앱 기능을 위해 외부로 보내는 정보
 
@@ -97,7 +97,7 @@ MySherPa(이하 "앱")는 여행 일정, 장소, 사진, PDF, 메모 같은 여�
 
 # MySherPa Privacy Policy
 
-Effective date: December 8, 2026
+Effective date: December 12, 2026
 
 MySherPa ("the app") is a trip planner that stores your trip information — plans, places, photos, PDFs and notes — **only on your iPhone or Android phone**. The same policy applies to the iOS and Android apps; differences are noted. There is no sign-up or sign-in, and the developer runs no server.
 
@@ -110,8 +110,8 @@ Trip names and dates, places (name, address, coordinates), tags, notes, and the 
 - **Location:** The app does not request or collect your device's location (GPS). Place coordinates come from places you search for or pick on the map.
 - **Deletion:** Deleting a trip, place or document removes it from your device, and deleting the app removes everything. The app does not sync or back up to iCloud or any other service. Like any app, its data may be included in your iPhone's own backups. The Android app excludes its data from Google backup and device transfer.
 - **Traveler Info (passport, address, contact):** Traveler Info is encrypted and stored only in this iPhone's keychain. It is not included in iPhone backups or iCloud and is never sent to the developer. Each time you open it, you confirm it's you with Face ID (or Touch ID or your device passcode). The app does not ask for your Korean resident registration number. To delete it: tap [Delete All] in Traveler Info, or turn off your iPhone passcode. If you delete the app and install it again, any remaining Traveler Info is erased the first time the app opens.
-  - **Android:** Traveler Info is coming to the Android app in a later update. We will describe how it is stored and deleted here when it arrives.
-- **Camera (iOS app; on Android, coming with Traveler Info in a later update):** The camera is used only to read the two lines at the bottom of your passport to fill in Traveler Info. Reading happens on your device, and neither the camera view nor a passport photo is saved. Photos you pick with [Read from photo] are not saved after reading either.
+  - **Android:** Traveler Info is encrypted with an Android Keystore key, stored only inside the app on this phone, excluded from backups, and never sent to the developer. Each time you open it, you confirm it's you with strong biometrics (such as fingerprint) or your screen lock (PIN, pattern or password). Its contents don't appear in the recent-apps preview, screenshots or screen recordings. To delete it: tap [Delete All], turn off your screen lock, or delete the app (deleting the app erases it right away).
+- **Camera:** The camera is used only to read the two lines at the bottom of your passport to fill in Traveler Info. Reading happens on your device, and neither the camera view nor a passport photo is saved. Photos you pick with [Read from photo] are not saved after reading either.
 
 ## 2. Information sent to provide features
 
